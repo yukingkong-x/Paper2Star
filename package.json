@@ -1,0 +1,55 @@
+{
+  "name": "paper2star",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "assets:build": "blender -b --factory-startup --python scripts/build_assets.py",
+    "build:voice": "python scripts/build_voice.py",
+    "assets:check": "blender -b --factory-startup --python scripts/self_check.py -- --out docs/selfcheck-result.json",
+    "styleframe": "blender -b --factory-startup --python scripts/render_styleframe.py",
+    "check:runtime": "node scripts/runtime_check.mjs",
+    "check:play": "node scripts/playability_check.mjs",
+    "check:story": "node scripts/story_check.mjs",
+    "check:loop": "node scripts/loop_check.mjs",
+    "check:cruise": "node scripts/cruise_check.mjs",
+    "check:create": "node scripts/create_check.mjs",
+    "check:create_ai": "node scripts/create_ai_check.mjs",
+    "check:category": "node scripts/category_check.mjs",
+    "check:voice": "node scripts/voice_check.mjs",
+    "check:teacher": "node scripts/teacher_check.mjs",
+    "check:student": "node scripts/student_check.mjs",
+    "check:bridge": "node scripts/bridge_check.mjs",
+    "check:pilot": "node scripts/pilot_check.mjs",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/rapier": "^2.2.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "postprocessing": "^6.37.8",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.187.0",
+    "@types/howler": "^2.2.12",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "puppeteer-core": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

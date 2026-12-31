@@ -1,0 +1,376 @@
+{
+  "cards": [
+    {
+      "id": "seed",
+      "subject": "生命科学",
+      "subjectIcon": "🌱",
+      "colorKey": "mint",
+      "title": "小种子怎么知道往上长",
+      "emoji": "🌱",
+      "avatar": "👩‍🌾",
+      "segments": [
+        { "icon": "🌰", "text": "种子睡在泥土里，没有眼睛，也能分清上下。", "speech": "小种子睡在黑黑的泥土里。它没有眼睛，却知道哪边是上，哪边是下，是不是很神奇呀？" },
+        { "icon": "🪨", "text": "它肚子里有小小的「重力感应石」，会往下沉。", "speech": "原来种子的肚子里，藏着几颗小小的小石头。地球一拉，小石头就慢慢沉到最下面去啦。" },
+        { "icon": "🌿", "text": "石头沉到下面，根就往下钻，芽就往上顶！", "speech": "小石头沉下去的那一头，就长出根，往土里钻；另一头就长出小芽，用力往上顶，钻出地面见到太阳啦！" }
+      ],
+      "quiz": [
+        {
+          "question": "小种子哪一边会长出根？",
+          "options": [
+            { "icon": "⬇️", "label": "往下钻", "correct": true },
+            { "icon": "⬆️", "label": "往上飞", "correct": false },
+            { "icon": "🔄", "label": "转圈圈", "correct": false }
+          ]
+        },
+        {
+          "question": "种子靠什么分清上和下？",
+          "options": [
+            { "icon": "🪨", "label": "肚子里的小石头", "correct": true },
+            { "icon": "👀", "label": "用眼睛看", "correct": false },
+            { "icon": "📣", "label": "听妈妈喊", "correct": false }
+          ]
+        },
+        {
+          "question": "小芽为什么要用力往上顶？",
+          "options": [
+            { "icon": "☀️", "label": "想钻出去见太阳", "correct": true },
+            { "icon": "🌙", "label": "想去找月亮", "correct": false },
+            { "icon": "🎈", "label": "想变成气球", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 12,
+      "from": "农林大学 · 小满学姐"
+    },
+    {
+      "id": "moon",
+      "subject": "宇宙科学",
+      "subjectIcon": "🌙",
+      "colorKey": "sky",
+      "title": "月亮为什么跟着我走",
+      "emoji": "🌙",
+      "avatar": "👨‍🔬",
+      "segments": [
+        { "icon": "🚶", "text": "晚上走路，月亮好像一直悄悄跟在后面。", "speech": "晚上和爸爸妈妈散步的时候，你有没有发现，月亮一直跟着我们走呀？" },
+        { "icon": "🌍", "text": "其实月亮离我们特别远，有三十八万公里呢。", "speech": "其实呀，月亮离我们特别特别远，比绕地球跑九圈还要远，所以看起来只有小小的圆盘。" },
+        { "icon": "✨", "text": "你走一小段，它几乎没动，就像贴在天上跟着你。", "speech": "我们走的那一点点路，跟这么远的距离比起来太小啦，月亮看起来就几乎没动，好像一直贴在天上陪着我们。" }
+      ],
+      "quiz": [
+        {
+          "question": "月亮真的在追着我们跑吗？",
+          "options": [
+            { "icon": "🙅", "label": "没有，它太远啦", "correct": true },
+            { "icon": "🏃", "label": "它在追我", "correct": false },
+            { "icon": "🎈", "label": "它是气球", "correct": false }
+          ]
+        },
+        {
+          "question": "月亮离我们有多远？",
+          "options": [
+            { "icon": "🚀", "label": "特别远，要飞好久", "correct": true },
+            { "icon": "🖐️", "label": "一伸手就摸到", "correct": false },
+            { "icon": "🏫", "label": "就在学校旁边", "correct": false }
+          ]
+        },
+        {
+          "question": "走了一小段，月亮为什么像没动？",
+          "options": [
+            { "icon": "📏", "label": "我们走的路太短啦", "correct": true },
+            { "icon": "😴", "label": "月亮睡着了", "correct": false },
+            { "icon": "🧲", "label": "被磁铁吸住了", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 9,
+      "from": "天文社 · 阿哲哥哥"
+    },
+    {
+      "id": "cat",
+      "subject": "人工智能",
+      "subjectIcon": "🐱",
+      "colorKey": "coral",
+      "title": "机器人怎么认出一只猫",
+      "emoji": "🐱",
+      "avatar": "👩‍💻",
+      "segments": [
+        { "icon": "🤖", "text": "机器人刚出生的时候，也不认识猫。", "speech": "机器人刚刚被做出来的时候，什么也不认识，连小猫和小狗都分不清呢。" },
+        { "icon": "🖼️", "text": "我们给它看好多好多张猫的照片。", "speech": "于是我们给它看成千上万张猫的照片，一遍又一遍，就像小朋友翻绘本一样。" },
+        { "icon": "🐈", "text": "它记住尖耳朵、胡须和圆脸，下次就认出来啦！", "speech": "慢慢地，它记住了尖尖的耳朵、长长的胡须和圆圆的脸。下次再见到猫，它就会说：这是一只猫！" }
+      ],
+      "quiz": [
+        {
+          "question": "机器人是靠什么学会认猫的？",
+          "options": [
+            { "icon": "📚", "label": "看很多照片", "correct": true },
+            { "icon": "🍪", "label": "吃小饼干", "correct": false },
+            { "icon": "💤", "label": "睡一大觉", "correct": false }
+          ]
+        },
+        {
+          "question": "机器人记住了猫的什么？",
+          "options": [
+            { "icon": "🐈", "label": "尖耳朵和胡须", "correct": true },
+            { "icon": "🎂", "label": "它的生日", "correct": false },
+            { "icon": "🚌", "label": "坐几路车", "correct": false }
+          ]
+        },
+        {
+          "question": "刚做出来时，机器人认识猫吗？",
+          "options": [
+            { "icon": "🙅", "label": "不认识，要慢慢学", "correct": true },
+            { "icon": "✅", "label": "一出生就会", "correct": false },
+            { "icon": "🔮", "label": "靠猜的", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 21,
+      "from": "计算机系 · 林林姐姐"
+    },
+    {
+      "id": "drop",
+      "subject": "材料化学",
+      "subjectIcon": "💧",
+      "colorKey": "lemon",
+      "title": "水珠为什么是圆圆的",
+      "emoji": "💧",
+      "avatar": "🧑‍🔬",
+      "segments": [
+        { "icon": "🍃", "text": "荷叶上的小水珠，总是圆滚滚地滚来滚去。", "speech": "下雨之后，荷叶上会有一颗颗小水珠，圆滚滚的，滚来滚去像在玩滑梯。" },
+        { "icon": "🤝", "text": "水的小伙伴们会手拉手，一起往中间抱。", "speech": "水是由好多好多看不见的小伙伴组成的，它们喜欢手拉着手，还一起使劲往中间抱。" },
+        { "icon": "🫧", "text": "抱成球最省力，所以水珠就变圆啦！", "speech": "大家抱成一个球的时候最省力、最舒服，所以小水珠就变成圆圆的啦。" }
+      ],
+      "quiz": [
+        {
+          "question": "水珠圆圆的是因为什么？",
+          "options": [
+            { "icon": "🤝", "label": "大家往中间抱", "correct": true },
+            { "icon": "📦", "label": "被装进盒子", "correct": false },
+            { "icon": "🎨", "label": "被画圆的", "correct": false }
+          ]
+        },
+        {
+          "question": "水是由什么组成的？",
+          "options": [
+            { "icon": "🔵", "label": "好多看不见的小伙伴", "correct": true },
+            { "icon": "🧱", "label": "小砖块", "correct": false },
+            { "icon": "🍬", "label": "糖粒", "correct": false }
+          ]
+        },
+        {
+          "question": "抱成什么形状最省力？",
+          "options": [
+            { "icon": "⚪", "label": "圆圆的球", "correct": true },
+            { "icon": "📐", "label": "方方的盒", "correct": false },
+            { "icon": "📏", "label": "长长的条", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 15,
+      "from": "化学实验室 · 舟舟哥哥"
+    },
+    {
+      "id": "rainbow",
+      "subject": "光的秘密",
+      "subjectIcon": "🌈",
+      "colorKey": "sky",
+      "title": "彩虹是谁画上去的",
+      "emoji": "🌈",
+      "avatar": "👩‍🔬",
+      "segments": [
+        { "icon": "🌧️", "text": "雨停了，太阳一出来，天上挂起一道彩色小桥。", "speech": "下过雨，太阳公公一出来，天上有时候会挂起一道弯弯的彩虹，像一座彩色的小桥。" },
+        { "icon": "💡", "text": "阳光看着白白的，其实藏着好多种颜色。", "speech": "太阳光看起来白白的，其实呀，它肚子里藏着好多种颜色，只是平时都抱在一起，我们分不出来。" },
+        { "icon": "💧", "text": "小雨滴把颜色轻轻分开，排成一道弧线。", "speech": "空气里还剩着好多小雨滴，阳光钻进去、拐了个弯，那些颜色就被轻轻分开啦，排成一道漂亮的弧线。" }
+      ],
+      "quiz": [
+        {
+          "question": "白白的阳光里其实藏着什么？",
+          "options": [
+            { "icon": "🎨", "label": "好多种颜色", "correct": true },
+            { "icon": "🍚", "label": "白米饭", "correct": false },
+            { "icon": "🧂", "label": "盐", "correct": false }
+          ]
+        },
+        {
+          "question": "是谁把颜色分开的？",
+          "options": [
+            { "icon": "💧", "label": "空中的小雨滴", "correct": true },
+            { "icon": "🧹", "label": "小扫把", "correct": false },
+            { "icon": "🎩", "label": "魔术帽", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 18,
+      "from": "物理系 · 小柚学姐"
+    },
+    {
+      "id": "ant",
+      "subject": "动物行为",
+      "subjectIcon": "🐜",
+      "colorKey": "lemon",
+      "title": "小蚂蚁怎么叫来同伴",
+      "emoji": "🐜",
+      "avatar": "👨‍🎓",
+      "segments": [
+        { "icon": "🍪", "text": "找到一块饼干渣，小蚂蚁不急着吃。", "speech": "小蚂蚁找到一块饼干渣，不急着吃，先顺着原路，一步一步走回自己的家。" },
+        { "icon": "👣", "text": "它一路留下一点点我们闻不到的气味。", "speech": "它一边走，一边在路上留下一点点我们闻不到的气味，就像撒了一串看不见的小路标。" },
+        { "icon": "🧭", "text": "同伴闻着味儿，排着队就找到了吃的。", "speech": "家里的伙伴闻到这串味儿，就排着队顺着走，轻轻松松也能找到那块饼干渣啦。" }
+      ],
+      "quiz": [
+        {
+          "question": "蚂蚁靠什么给同伴指路？",
+          "options": [
+            { "icon": "👃", "label": "留下气味小路标", "correct": true },
+            { "icon": "📱", "label": "发一条消息", "correct": false },
+            { "icon": "🗺️", "label": "画一张地图", "correct": false }
+          ]
+        },
+        {
+          "question": "找到食物后，它先做什么？",
+          "options": [
+            { "icon": "🏠", "label": "先走回家报信", "correct": true },
+            { "icon": "😋", "label": "一个人马上吃完", "correct": false },
+            { "icon": "😴", "label": "先睡一觉", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 14,
+      "from": "生物系 · 阿栗哥哥"
+    },
+    {
+      "id": "balloon",
+      "subject": "气体与浮力",
+      "subjectIcon": "🎈",
+      "colorKey": "sky",
+      "title": "气球为什么不往下掉",
+      "emoji": "🎈",
+      "avatar": "👨‍🚀",
+      "segments": [
+        { "icon": "🎈", "text": "松开手，有些气球慢悠悠往天上飘。", "speech": "在户外松开手，有些气球不往下掉，反而慢悠悠地往天上飘，越飘越高。" },
+        { "icon": "🪶", "text": "因为里面装的气，比周围的空气轻。", "speech": "因为气球肚子里装的气，比周围普通的空气要轻好多，轻的东西就想往上浮。" },
+        { "icon": "🪨", "text": "石头比空气重，一松手就往下落。", "speech": "石头就不一样啦，它比空气重得多，一松手就往下掉。轻的往上、重的往下，是不是很好记？" }
+      ],
+      "quiz": [
+        {
+          "question": "气球往上飘，是因为里面的气？",
+          "options": [
+            { "icon": "🪶", "label": "比空气轻", "correct": true },
+            { "icon": "🪨", "label": "比空气重", "correct": false },
+            { "icon": "🍲", "label": "是热乎的", "correct": false }
+          ]
+        },
+        {
+          "question": "石头松开手会怎么样？",
+          "options": [
+            { "icon": "⬇️", "label": "往下掉", "correct": true },
+            { "icon": "⬆️", "label": "往上飞", "correct": false },
+            { "icon": "🌀", "label": "转圈圈", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 11,
+      "from": "航模社 · 小满哥哥"
+    },
+    {
+      "id": "ice",
+      "subject": "物态变化",
+      "subjectIcon": "🍦",
+      "colorKey": "mint",
+      "title": "冰棍为什么会冒白雾",
+      "emoji": "🍦",
+      "avatar": "👩‍🍳",
+      "segments": [
+        { "icon": "🍦", "text": "夏天拿出冰棍，它周围飘着白白的雾。", "speech": "夏天从冰箱里拿出一根冰棍，会看见它周围飘着白白的雾气，像在冒烟一样。" },
+        { "icon": "💨", "text": "那不是烟，是空气里的水汽冻成了小水珠。", "speech": "那不是烟哦。是空气里看不见的水汽，碰到冰冰的棍子，一下子冻成了好多很小很小的小水珠。" },
+        { "icon": "☀️", "text": "小水珠成群飘着，看起来就像一团白雾。", "speech": "这些小水珠成群飘在一起，被光一照，我们看起来就像一团白白的雾啦。" }
+      ],
+      "quiz": [
+        {
+          "question": "冰棍冒的白雾其实是什么？",
+          "options": [
+            { "icon": "💧", "label": "很小的小水珠", "correct": true },
+            { "icon": "🔥", "label": "烟", "correct": false },
+            { "icon": "☁️", "label": "棉花", "correct": false }
+          ]
+        },
+        {
+          "question": "水汽为什么会变成小水珠？",
+          "options": [
+            { "icon": "❄️", "label": "碰到冰棍变冷了", "correct": true },
+            { "icon": "🔥", "label": "被太阳烤热了", "correct": false },
+            { "icon": "🎨", "label": "被染白了", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 16,
+      "from": "食品系 · 小棠学姐"
+    },
+    {
+      "id": "echo",
+      "subject": "声音的秘密",
+      "subjectIcon": "⛰️",
+      "colorKey": "plum",
+      "title": "山谷里谁在学我说话",
+      "emoji": "⛰️",
+      "avatar": "🧑‍🔬",
+      "segments": [
+        { "icon": "⛰️", "text": "对着山谷喊一声，过一会儿又听见自己。", "speech": "站在山谷里大喊一声，过一小会儿，会听见好像有人把你的话又学了一遍。" },
+        { "icon": "🔊", "text": "声音撞到远远的山壁，会像皮球一样弹回来。", "speech": "声音跑得很快，撞到远远的山壁上，会像皮球一样弹回来，跑回你的耳朵里。" },
+        { "icon": "⏱️", "text": "山越远，回来的时间就越长。", "speech": "山离得越远，声音跑这一趟就越久，所以要等一下才听得见，就像回声在跟你玩躲猫猫。" }
+      ],
+      "quiz": [
+        {
+          "question": "回声是怎么来的？",
+          "options": [
+            { "icon": "🔁", "label": "声音撞山壁弹回来", "correct": true },
+            { "icon": "👥", "label": "有人在学你", "correct": false },
+            { "icon": "📻", "label": "山里有收音机", "correct": false }
+          ]
+        },
+        {
+          "question": "山越远，回声会怎么样？",
+          "options": [
+            { "icon": "⏳", "label": "等得越久", "correct": true },
+            { "icon": "🔔", "label": "马上就到", "correct": false },
+            { "icon": "🔇", "label": "完全听不见", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 13,
+      "from": "声学实验室 · 大山哥哥"
+    },
+    {
+      "id": "sunflower",
+      "subject": "植物观察",
+      "subjectIcon": "🌻",
+      "colorKey": "lemon",
+      "title": "向日葵真的会转头吗",
+      "emoji": "🌻",
+      "avatar": "👩‍🌾",
+      "segments": [
+        { "icon": "🌻", "text": "还没长大的向日葵，会跟着太阳慢慢转。", "speech": "还没长大的向日葵，花盘会跟着太阳，从东边慢慢转到西边，像在轻轻点头。" },
+        { "icon": "🌱", "text": "背光的那面长得快，茎就朝太阳弯过去。", "speech": "因为茎背着太阳的那一面，会长得快一点点，两边一不一样长，茎就慢慢朝太阳弯过去啦。" },
+        { "icon": "🌞", "text": "花盘长结实以后，就安静朝着东边不动了。", "speech": "等花盘长结实、变沉了，它就不怎么转了，多半安安静静朝着东边，等早上的太阳。" }
+      ],
+      "quiz": [
+        {
+          "question": "年轻的向日葵会跟着谁转？",
+          "options": [
+            { "icon": "☀️", "label": "太阳", "correct": true },
+            { "icon": "🌙", "label": "月亮", "correct": false },
+            { "icon": "🧭", "label": "指南针", "correct": false }
+          ]
+        },
+        {
+          "question": "茎为什么会弯向太阳？",
+          "options": [
+            { "icon": "📏", "label": "两边长得不一样快", "correct": true },
+            { "icon": "🎣", "label": "被线拉着", "correct": false },
+            { "icon": "💨", "label": "被风吹歪", "correct": false }
+          ]
+        }
+      ],
+      "flowers": 20,
+      "from": "农学院 · 小葵学姐"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+# 依赖（npm install 可随时重建）
+node_modules/
+
+# 构建产物（npm run build 生成）
+dist/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 操作系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak
+*.orig
+
+# 环境变量与密钥（绝不入库）
+.env
+.env.local
+.env.*.local
+
+# 打包归档与申报材料
+*.zip
+*.pdf
+
+# 备份解压副本、临时草稿与对照文件
+Paper2Star-source/
+_check.js
+_kb_moon.txt
+edumind_ai_teacher_workspace*.html
+
+# 建模原始素材（运行不需要，仅构建期使用）
+asset-source/
+
+# 过程截图、演示记录与工作区数据
+docs/
+*.miora
+*.genie
+.workbuddy/
+
+# 查重与检查脚本输出
+*.key
+config.local.json
+example/_work_*/
+*_seal.json
+~$*

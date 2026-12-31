@@ -1,0 +1,80 @@
+{
+  "name": "paper2star",
+  "version": "1.0.0",
+  "description": "Paper2Star - 漂浮玩具乐园 / 太空自由探索小游戏",
+  "meta": {
+    "audience": "5-9 岁（可放宽），零文字，靠图标/颜色/音效引导",
+    "loop": "自由驾驶探索 + 轻量收集（无计时、无失败）",
+    "vehicle": "豆荚飞船（Kenney craft_speeder 改造 + 泡泡舱 + 小外星人驾驶员）",
+    "stations": 3,
+    "platforms": "手机 / 平板 / 电脑浏览器"
+  },
+  "background": {
+    "deepSpace": "#0A0E27",
+    "nearSpace": "#141B3E",
+    "fog": "#121A3C",
+    "fogNear": 24,
+    "fogFar": 118,
+    "note": "深靛蓝底，雾色调暗收近，避免把远景洗成灰蓝；亮色玩具元素才会跳出来"
+  },
+  "toyColors": {
+    "cream":     { "hex": "#F7EFE2", "usage": "主体玩具胶：船体、平台、路沿", "role": "toyMatte" },
+    "coral":     { "hex": "#FF8FA3", "usage": "糖果星球 / 粉色轨道 / 果冻", "role": "toyMatte" },
+    "mint":      { "hex": "#7BE0AD", "usage": "能量体 / 薄荷绿轨道", "role": "energy" },
+    "lemon":     { "hex": "#FFD166", "usage": "音乐星球 / 星星 / 收集物", "role": "toyMatte" },
+    "sky":       { "hex": "#5BC8FF", "usage": "科幻基地 / 蓝色轨道 / 信标", "role": "semiMetal" },
+    "slate":     { "hex": "#3C4870", "usage": "金属暗部 / 结构阴影", "role": "semiMetal" },
+    "silver":    { "hex": "#C9D6E8", "usage": "半金属高光件", "role": "semiMetal" },
+    "plum":      { "hex": "#7A5CFF", "usage": "隐藏岔路 / 神秘彩蛋", "role": "energy" }
+  },
+  "materialTiers": {
+    "toyMatte": {
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "clearcoat": 0.12,
+      "note": "磨砂硅胶玩具，高 Roughness，绝不镜面"
+    },
+    "semiMetal": {
+      "metallic": 0.55,
+      "roughness": 0.30,
+      "clearcoat": 0.25,
+      "note": "飞船能量件 / 科幻结构，靠 HDRI 环境反射出高级玩具质感"
+    },
+    "energy": {
+      "metallic": 0.0,
+      "roughness": 0.35,
+      "emissiveIntensity": 1.7,
+      "note": "自发光只给能量核心、光环、信标、尾焰、收集物"
+    }
+  },
+  "emissiveRules": {
+    "allow": ["能量水晶", "星球光环", "信标光柱", "飞船尾焰", "收集星星", "加速环", "路标灯"],
+    "deny": ["船体", "平台", "地形", "陨石", "建筑主体"],
+    "bloom": { "intensity": 0.55, "luminanceThreshold": 0.72, "luminanceSmoothing": 0.25, "mipmapBlur": true }
+  },
+  "shapeRules": {
+    "bevelWidth": 0.03,
+    "bevelSegments": 2,
+    "detailTiers": 2,
+    "silhouette": "统一圆角、不描边；靠环境光 + AO 分离轮廓",
+    "scaleUnit": 1.0,
+    "note": "Kenney 原生 1 单位模块网格；所有模型归一到同一尺度后再摆放"
+  },
+  "motionRules": {
+    "spring": { "stiffness": 210, "damping": 14, "sequence": [1.0, 1.25, 0.95, 1.0] },
+    "float": { "amplitude": 0.12, "speed": 0.6, "phaseOffsetPerObject": true },
+    "lean": { "maxRoll": 0.22, "maxPitch": 0.10, "damping": 8 },
+    "thruster": { "minLength": 0.35, "maxLength": 1.5 },
+    "camera": { "followLerp": 0.075, "stationTransition": 1.15 }
+  },
+  "stationColors": {
+    "candy": { "key": "coral", "icon": "circle",  "badge": "star" },
+    "scifi": { "key": "sky",   "icon": "square",  "badge": "bolt" },
+    "music": { "key": "lemon", "icon": "note",    "badge": "note" }
+  },
+  "readability": {
+    "far": "只显示颜色信标光柱，看不见站点本体（保留未知感）",
+    "near": "路面流动发光箭头 + 颜色编码，路口形状图标，零文字",
+    "layering": "高处装饰 / 路面主角 / 低处碎片，装饰降饱和不抢视线"
+  }
+}
